@@ -1,0 +1,9 @@
+dbx
+stats
+xquartz
+bitwarden
+artcraft
+netbird-app
+motrix
+nextcloud
+obsidian
