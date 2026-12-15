@@ -7,3 +7,5 @@ netbird-app
 motrix
 nextcloud
 obsidian
+utm
+temurin
